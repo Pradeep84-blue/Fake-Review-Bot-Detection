@@ -11,6 +11,4 @@ Electronics dataset.
 - Natural Language Processing
 - Google Colab
 - Scikit-learn
-
-## Project Status
-Under Development
+  
