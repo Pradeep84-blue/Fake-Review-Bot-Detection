@@ -1,0 +1,12 @@
+streamlit
+scikit-learn
+pandas
+numpy
+scipy
+vaderSentiment
+joblib
+matplotlib
+seaborn
+pyarrow
+huggingface_hub
+kagglehub
